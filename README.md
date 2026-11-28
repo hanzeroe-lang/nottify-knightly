@@ -1,27 +1,40 @@
 <img src="BANNER.png" alt="Nottify Knightly" width="100%">
 
-# Nottify Knightly
+# 🌙 Nottify Knightly
 
-**The nightly build of Nottify.** New features land here first — often rough, always exciting.
+**The nightly build of Nottify — where new features land first.** ⚡
 
-Knightly is a **separate app** with its own package name, so you can keep stable **Nottify** and **Nottify Knightly** installed side by side on the same phone.
+Knightly is the experimental channel: fresh ideas, rough edges, and all the exciting stuff before it reaches stable. If you want to see what's next, this is the place. ✨
 
-- Features first: everything new is published here before the stable release
-- Independent updates: Knightly checks this repo's Releases; stable checks the main repo
-- Same source: promoting a Knightly build to stable is a rebuild without the nightly flag, never a copy-paste of changes
-- May be unstable: nightly builds can contain bugs — that is the point
+> 🧪 **Features first** · 📱 **Installs beside stable** · 🔄 **Own update channel** · 🧱 **Same source code**
 
-## Get it
+---
 
-Download the latest signed APK from [Releases](../../releases). Install it next to stable Nottify — no uninstall needed.
+## 🚀 What Knightly is
 
-- Package: `com.hanzeroe.nottify.knightly`
-- Stable app: https://github.com/hanzeroe-lang/nottify
+- 🧪 **Everything new, first** — features arrive here before stable Nottify
+- 📱 **Separate app** (`com.hanzeroe.nottify.knightly`) — keep stable **Nottify** and **Knightly** installed side by side
+- 🔄 **Independent updates** — Knightly checks this repo's Releases; stable checks the main repo
+- 🧱 **Same source** — promoting a Knightly build to stable is a rebuild of the same commit, never a copy of changes
+- ⚠️ **May be unstable** — nightly builds can contain bugs. That's the point: break it here, fix it before stable 🌙
 
-## Collaboration
+---
 
-Built with [Baraka-kileo](https://github.com/Baraka-kileo), author of M.E.T.H — https://github.com/Baraka-kileo/meth-releases
+## 📥 Get it
 
-## License
+Download the latest signed APK from the [Releases page](../../releases). Install it next to stable Nottify — no uninstall needed. 🎉
 
-MIT — same as stable Nottify.
+- **Knightly package:** `com.hanzeroe.nottify.knightly`
+- **Stable app:** https://github.com/hanzeroe-lang/nottify
+
+---
+
+## 🤝 Collaboration
+
+Built with **[Baraka-kileo](https://github.com/Baraka-kileo)**, author of **M.E.T.H** — https://github.com/Baraka-kileo/meth-releases
+
+---
+
+## 📄 License
+
+MIT — same as stable Nottify. 💚
