@@ -29,12 +29,6 @@ Download the latest signed APK from the [Releases page](../../releases). Install
 
 ---
 
-## 🤝 Collaboration
-
-Built with **[Baraka-kileo](https://github.com/Baraka-kileo)**, author of **M.E.T.H** — https://github.com/Baraka-kileo/meth-releases
-
----
-
 ## 📄 License
 
 MIT — same as stable Nottify. 💚
